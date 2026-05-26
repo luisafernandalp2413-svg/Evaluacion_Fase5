@@ -21,3 +21,17 @@ def clasificar_compromiso (segundos, clics):
     
     else:
         return "Medio"
+
+#Informe final de la clasificación de cada cliente
+    
+    print ("INFORME DE CLASIFICACIÓN FINAL")
+for sesiones in DatosClientes:
+
+    ID = sesiones ["ID"]
+    segundos = sesiones ["segundos"]
+    clics = sesiones ["clics"]
+
+    clasificacion = clasificar_compromiso (segundos, clics)
+
+    print ("Cliente:", ID)
+    print ("Clasificación:", clasificacion)
