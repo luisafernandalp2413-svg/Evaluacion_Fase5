@@ -9,3 +9,15 @@ DatosClientes = [
     {"ID": 104, "segundos": 190, "clics": 2},
     {"ID": 105, "segundos": 30, "clics": 7},
 ]
+
+#Definición de función para clasificar el nivel de compromiso
+
+def clasificar_compromiso (segundos, clics):
+    if segundos > 180 and clics > 8:
+        return "Alto"
+    
+    elif segundos < 60 or clics < 3:
+        return "Bajo"
+    
+    else:
+        return "Medio"
